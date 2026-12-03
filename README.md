@@ -23,7 +23,7 @@ Runtime is a few seconds on a laptop, with no GPU or network. The scripts are de
 |---|---|---|
 | Table 2, Appendix B (screen decisions; caught, missed, and extra reviews) | `scripts/cases.py` | `results/cases_output.txt` |
 | Section 5.3 exploratory checks (refined defect question, screen without Question 1, square-root bounds, R3 relabeled) | `scripts/cases.py` | `results/cases_output.txt` |
-| Section 5.1 counts (22 of 28 and 4; 453 and 11; orders 582, 3, and 10; reversals; score-shift ranges) and the Section 5.3 square-root counts (487 and 8) | `scripts/pairs.py` | `results/pairs_output.txt` |
+| Section 5.1 counts (22 of 28 and 4; 453 and 11; orders 582, 3, and 10; reversals, none of which hold in the opposite direction; score-shift ranges) and the Section 5.3 square-root counts (487 and 8) | `scripts/pairs.py` | `results/pairs_output.txt` |
 | Figure 2 and the median half-width (3.25) | `scripts/figure2.py` | `results/figure2.png` |
 | Table 1 scores | `data/*.csv` and the sources below | — |
 | Code-required decisions and their reasons | `configs/protocol_2026-11-12.md`, section 4 | — |

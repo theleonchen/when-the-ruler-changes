@@ -4,7 +4,8 @@ square-root check in Section 5.3).
 For every pair of systems that appear on both versions, report how many
 pairwise orders stayed the same, reversed, or gained or lost a tie, how many
 comparisons held before the change at margins of 0, 3 and 6 points, and how
-many of those stopped holding afterwards. A comparison "A scores above B"
+many of those stopped holding afterwards (and how many now hold in the
+opposite direction). A comparison "A scores above B"
 holds when A's lower bound exceeds B's upper bound by more than the margin.
 Bounds are combined by adding half-widths (main analysis) or by the square
 root of the sum of their squares (exploratory check).
@@ -54,13 +55,15 @@ def compare(before, after, label):
     for combine in ["sum", "sqrt"]:
         row = []
         for m in MARGINS:
-            held = lost = 0
+            held = lost = reverse = 0
             for x, y in pairs:
                 a, b = (x, y) if v0[x][0] >= v0[y][0] else (y, x)
                 if holds(*v0[a], *v0[b], m, combine):
                     held += 1
-                    lost += not holds(*v1[a], *v1[b], m, combine)
-            row.append(f"m={m}: held {held}, stopped holding {lost}")
+                    if not holds(*v1[a], *v1[b], m, combine):
+                        lost += 1
+                        reverse += holds(*v1[b], *v1[a], m, combine)
+            row.append(f"m={m}: held {held}, stopped holding {lost}, now hold in reverse {reverse}")
         print(f"bounds combined by {combine}: " + " | ".join(row))
 
 
