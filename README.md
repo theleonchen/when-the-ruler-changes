@@ -25,7 +25,9 @@ Runtime is a few seconds on a laptop, with no GPU or network. The scripts are de
 | Section 5.3 exploratory checks (refined defect question, screen without Question 1, square-root bounds, R3 relabeled) | `scripts/cases.py` | `results/cases_output.txt` |
 | Section 5.1 counts (22 of 28 and 4; 453 and 11; orders 582, 3, and 10; reversals, none of which hold in the opposite direction; score-shift ranges) and the Section 5.3 square-root counts (487 and 8) | `scripts/pairs.py` | `results/pairs_output.txt` |
 | Figure 2 and the median half-width (3.25) | `scripts/figure2.py` | `results/figure2.png` |
-| Table 1 scores | `data/*.csv` and the sources below | — |
+| Table 1 scores | `data/*.csv`; cases R4 and R5 from the Anthropic system cards and issue #2218 (values in `scripts/cases.py`) | — |
+| Section 4.2 worked examples | Arithmetic on the R2 and R3 inputs in `scripts/cases.py`; the two-decimal bounds (64.76 and 61.74) are from the Terminal-Bench 4.1 release post | `results/cases_output.txt` (decisions) |
+| Figure 1 (flowchart of the screen) | Drawn in the paper's LaTeX source from the protocol, section 1; no code | — |
 | Code-required decisions and their reasons | `configs/protocol_2026-11-12.md`, section 4 | — |
 
 ## Data sources and licenses
@@ -34,4 +36,4 @@ Runtime is a few seconds on a laptop, with no GPU or network. The scripts are de
 - Case R4 (entered in `scripts/cases.py`): Claude Opus 4.8 system card (May 28, 2026), p. 64; Claude Sonnet 5 system card (June 30, 2026), pp. 43–44.
 - Case R5 (entered in `scripts/cases.py`): Terminal-Bench issue #2218 (https://github.com/harbor-framework/terminal-bench/issues/2218), an open proposal that was not applied as of November 18, 2026.
 
-The scores are public figures reproduced for research with citation and remain subject to their publishers' terms. The code may be reused with attribution.
+Licenses: no redistribution license was identified for the Terminal-Bench and Harbor Hub leaderboard figures, the Anthropic system cards, or the GitHub issue. The few numbers taken from them are reproduced here as factual data for research, with citation, and remain subject to their publishers' terms. The code in `scripts/` may be reused with attribution.
