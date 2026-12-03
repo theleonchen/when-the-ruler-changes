@@ -1,0 +1,13 @@
+## TB 2.0 -> 2.1: 14 systems, 91 comparisons, reversed 11, score shifts -0.9 to 12.1 (no bounds published)
+
+## TB 3.0 -> 4.0: 8 matched systems, 28 comparisons
+orders unchanged 23, reversed 5, tie gained or lost 0
+score shifts: -6.2 to 10.5
+bounds combined by sum: m=0: held 22, stopped holding 4 | m=3: held 14, stopped holding 2 | m=6: held 12, stopped holding 2
+bounds combined by sqrt: m=0: held 23, stopped holding 4 | m=3: held 16, stopped holding 1 | m=6: held 14, stopped holding 2
+
+## TB 4.0 -> 4.1: 35 matched systems, 595 comparisons
+orders unchanged 582, reversed 3, tie gained or lost 10
+score shifts: -1.2 to 2.7
+bounds combined by sum: m=0: held 453, stopped holding 11 | m=3: held 391, stopped holding 2 | m=6: held 358, stopped holding 4
+bounds combined by sqrt: m=0: held 487, stopped holding 8 | m=3: held 430, stopped holding 3 | m=6: held 379, stopped holding 3

@@ -1,0 +1,15 @@
+pair,tb20,tb21
+GPT-5.3-Codex (Codex CLI),73.3,79.1
+GPT-5.4 (Codex CLI),76.0,77.3
+Gemini 3.1 Pro (Terminus 2),63.0,70.7
+Opus 4.6 (Claude Code),58.0,70.1
+GPT-5.3-Codex (Terminus 2),64.7,68.5
+Gemini 3.1 Pro (Gemini CLI),61.3,67.1
+GPT-5.4 mini (Codex CLI),57.8,66.1
+Opus 4.6 (Terminus 2),62.9,63.8
+Sonnet 4.6 (Claude Code),51.9,58.5
+Gemini 3 Flash (Gemini CLI),47.4,56.9
+GPT-5.4 (Terminus 2),55.1,54.8
+Gemini 3 Flash (Terminus 2),51.7,54.2
+Sonnet 4.6 (Terminus 2),48.0,51.5
+GPT-5.4 mini (Terminus 2),37.8,36.9

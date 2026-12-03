@@ -1,0 +1,36 @@
+## Screen decisions per case
+R1 m=0: REFER (held before None, after None; Q1 -; Q2 flag) | m=3: REFER (held before None, after None; Q1 -; Q2 flag) | m=6: REFER (held before None, after None; Q1 -; Q2 flag)
+R2 m=0: REFER (held before False, after False; Q1 -; Q2 flag) | m=3: REFER (held before False, after False; Q1 -; Q2 flag) | m=6: REFER (held before True, after False; Q1 flag; Q2 flag)
+R3 m=0: REFER (held before False, after False; Q1 -; Q2 flag) | m=3: REFER (held before True, after False; Q1 flag; Q2 flag) | m=6: REFER (held before True, after True; Q1 -; Q2 flag)
+R4 m=0: REFER (cannot determine) | m=3: REFER (cannot determine) | m=6: REFER (cannot determine)
+R5 m=0: REFER (held before False, after None; Q1 -; Q2 flag) | m=3: REFER (held before False, after None; Q1 -; Q2 flag) | m=6: REFER (held before False, after None; Q1 -; Q2 flag)
+C1 m=0: no (held before True, after True; Q1 -; Q2 -) | m=3: no (held before True, after True; Q1 -; Q2 -) | m=6: no (held before True, after True; Q1 -; Q2 -)
+C2 m=0: REFER (held before True, after False; Q1 flag; Q2 -) | m=3: REFER (held before True, after False; Q1 flag; Q2 -) | m=6: no (held before True, after True; Q1 -; Q2 -)
+C3 m=0: REFER (held before True, after True; Q1 -; Q2 flag) | m=3: REFER (held before True, after True; Q1 -; Q2 flag) | m=6: REFER (held before True, after True; Q1 -; Q2 flag)
+C4 m=0: no (held before True, after True; Q1 -; Q2 -) | m=3: no (held before True, after True; Q1 -; Q2 -) | m=6: no (held before True, after True; Q1 -; Q2 -)
+C5 m=0: no (held before False, after False; Q1 -; Q2 -) | m=3: no (held before False, after False; Q1 -; Q2 -) | m=6: no (held before False, after False; Q1 -; Q2 -)
+
+## Code-required decisions (Table 2)
+screen, m=0: caught 5 of 5, missed [], extra 2 ['R3', 'R5']
+screen, m=3: caught 5 of 5, missed [], extra 2 ['R3', 'R5']
+screen, m=6: caught 4 of 5, missed ['C2'], extra 2 ['R3', 'R5']
+every-change rule: caught 5 of 5, missed [], extra 5 ['R3', 'R5', 'C1', 'C4', 'C5']
+rerun rule: caught 4 of 5, missed ['R4'], extra 1 ['C4']
+
+## Exploratory checks (Section 5.3)
+refined Question 2, m=0: caught 3 of 5, missed ['R2', 'C3'], extra 1 ['R5']
+refined Question 2, m=3: caught 3 of 5, missed ['R2', 'C3'], extra 2 ['R3', 'R5']
+refined Question 2, m=6: caught 3 of 5, missed ['C2', 'C3'], extra 1 ['R5']
+without Question 1, m=0: caught 4 of 5, missed ['C2'], extra 2 ['R3', 'R5']
+without Question 1, m=3: caught 4 of 5, missed ['C2'], extra 2 ['R3', 'R5']
+without Question 1, m=6: caught 4 of 5, missed ['C2'], extra 2 ['R3', 'R5']
+square-root bounds, m=0: caught 5 of 5, missed [], extra 2 ['R3', 'R5']
+square-root bounds, m=3: caught 4 of 5, missed ['C2'], extra 2 ['R3', 'R5']
+square-root bounds, m=6: caught 4 of 5, missed ['C2'], extra 2 ['R3', 'R5']
+
+## R3 relabeled as Code-required
+screen, m=0: caught 6 of 6, missed [], extra 1 ['R5']
+screen, m=3: caught 6 of 6, missed [], extra 1 ['R5']
+screen, m=6: caught 5 of 6, missed ['C2'], extra 1 ['R5']
+every-change rule: caught 6 of 6, missed [], extra 4 ['R5', 'C1', 'C4', 'C5']
+rerun rule: caught 4 of 6, missed ['R3', 'R4'], extra 1 ['C4']
